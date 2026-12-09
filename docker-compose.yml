@@ -38,5 +38,17 @@ services:
       retries: 10
       start_period: 10s
 
+  selenium:
+    profiles: ["testing"]
+    build: ./tests
+    environment:
+      BASE_URL: "http://web:8000"
+    depends_on:
+      web:
+        condition: service_healthy
+    shm_size: "256m"
+    volumes:
+      - ./reports:/tests/reports
+
 volumes:
   postgres_data:
