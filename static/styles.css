@@ -1,0 +1,38 @@
+:root {
+  color-scheme: light;
+}
+
+body {
+  min-height: 100vh;
+  background: #f2f5fa;
+  color: #18263d;
+}
+
+.dashboard {
+  max-width: 1120px;
+}
+
+.dashboard-header {
+  border-radius: 1.25rem;
+  background: linear-gradient(115deg, #172a4d, #244b81);
+  color: #fff;
+}
+
+.card {
+  border: 1px solid #dce4ef;
+  border-radius: 1rem;
+  box-shadow: 0 .25rem .75rem rgb(23 42 77 / 4%);
+}
+
+.count-card {
+  border-top: 3px solid #3265ae;
+}
+
+.task-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.task-description {
+  white-space: pre-wrap;
+}
